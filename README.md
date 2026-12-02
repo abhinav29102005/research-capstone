@@ -31,3 +31,9 @@
 - **Instant desktop cyber-physical attack demo + hardware PUF novelty (`₹9.8k–₹12.8k`):** Pick [`ideas/03.md`](./ideas/03.md) (`CAN-PULSE-TWIN`).
 - **Indigenous Indian satellite (`NavIC L1+L5`) + Wi-Fi FTM anti-spoof research:** Pick [`ideas/04.md`](./ideas/04.md) (`NAVIC-GUARD`).
 - **Full 3DGS + formally verified (`alpha,beta-CROWN`) mobile robot safety:** Pick [`ideas/05.md`](./ideas/05.md) (`UNSTRUCT-SHIELD`).
+
+---
+
+## Execution Status: New vs. Already Executed
+* **Are these 5 ideas already executed?** **No.** None of `01.md`–`05.md` have existing end-to-end code, trained weights, or hardware bench logs yet—they are **new, unexecuted cross-domain blueprints** ready for Month 1 implementation.
+* **What IS already executed?** Individual component blocks (e.g., `PyBaMM`, `TorchGeo`, `Kuro Siwo`, `ROAD CAN`, `TIAND-SLAM`, `MetaDrive`, `DriveStudio`, `alpha,beta-CROWN`, `ROS 2`, `acados`) exist as open-source tools, datasets, or single-domain papers. Inside each file (`01.md`–`05.md`), Section 9 cleanly separates **Already Executed Prior Work** from **What Is Genuinely New**, and Section 10 provides direct clickable GitHub/dataset/DOI/patent links.
