@@ -10,10 +10,10 @@
 | File | Rank | Score | Codename | Domains | Core 90-Day Innovation | **Year-1 Frontier Novelty ("What's New")** | Sw Cost | 1-Yr HW BOM |
 |---|---:|---:|---|---|---|---|---:|---:|
 | [`ideas/01.md`](./ideas/01.md) | **#1** | **93/100** | **`THERMO-ROUTE-PINN`** | B+C+A+H+G | Arrhenius PyBaMM-PINN eco-routing + `STM32` `acados` MPC | Zero-cost **PRBS `EIS-Lite` impedance probing** via MOSFET PWM + **Sentinel-2 canopy shadow** + **climate-clustered Federated SOH** | ₹0 | **₹14,850** |
-| [`ideas/02.md`](./ideas/02.md) | **#2** | **90/100** | **`SAR-FLOOD-GAUGE`** | G+H+E+A+F | Geometric SAR shadow masks + Hydro-MRF + ultrasonic `VFG` pod | **2-pod `LoRa SX1262` VDTN flood swarm** + **2D Shallow-Water PDE flood nowcaster** + **L-band (`NISAR`-ready) vegetation penetration** | ₹0 | **₹14,400** *(₹8.9k M1-3)* |
-| [`ideas/03.md`](./ideas/03.md) | **#3** | **89/100** | **`CAN-PULSE-TWIN`** | D+B+C+H | Air-gapped $V_t I_{\text{batt}}$ power conservation + $a_z$ pothole gating | **Analog cable-ringing & inverter-harmonic PUF** via `STM32` ADC + **802.11mc Wi-Fi FTM keyless relay gate** | ₹0 | **₹12,800** *(₹9.8k M1-3)* |
-| [`ideas/04.md`](./ideas/04.md) | **#4** | **88/100** | **`NAVIC-GUARD`** | D+F+G+C | NavIC `L1+L5` $\Delta C/N_0$ + Optical-Flow VIO vs. Wheel 3-way GLRT | **Opportunistic `ESP32-S3` 802.11mc Wi-Fi FTM tunnel anchors (`arXiv:2402.03449`)** + **ionospheric scintillation separation** | ₹0 | **₹18,700** *(₹16.4k M1-3)* |
-| [`ideas/05.md`](./ideas/05.md) | **#5** | **87/100** | **`UNSTRUCT-SHIELD`** | A+C+D+H | Conformal VRU uncertainty `DTCBF-QP` in `MetaDrive` + 4WD rover | **Closed-loop `DriveStudio`/`SplatAD` 3DGS wet-puddle Indian counterfactuals** + **$\alpha,\beta$-CROWN formal barrier certification** | ₹0 | **₹18,650** |
+| [`ideas/02.md`](./ideas/02.md) | **#2** | **90/100** | **`SAR-FLOOD-GAUGE`** | G+H+E+A+F | Geometric SAR shadow masks + Hydro-MRF + ultrasonic `VFG` pod | **2-pod `LoRa SX1262` VDTN flood swarm** + **2D shallow-water PDE flood nowcaster** + **L-band (`NISAR`-ready) vegetation penetration** | ₹0 | **₹14,400** *(₹8.9k M1-3)* |
+| [`ideas/03.md`](./ideas/03.md) | **#3** | **89/100** | **`CAN-PULSE-TWIN`** | D+B+C+H | Air-gapped $`V_t I_{\text{batt}}`$ power conservation + $`a_z`$ pothole gating | **Analog cable-ringing & inverter-harmonic PUF** via `STM32` ADC + **802.11mc Wi-Fi FTM keyless relay gate** | ₹0 | **₹12,800** *(₹9.8k M1-3)* |
+| [`ideas/04.md`](./ideas/04.md) | **#4** | **88/100** | **`NAVIC-GUARD`** | D+F+G+C | NavIC `L1+L5` $`\Delta C/N_0`$ + Optical-Flow VIO vs. Wheel 3-way GLRT | **Opportunistic `ESP32-S3` 802.11mc Wi-Fi FTM tunnel anchors (`arXiv:2402.03449`)** + **ionospheric scintillation separation** | ₹0 | **₹18,700** *(₹16.4k M1-3)* |
+| [`ideas/05.md`](./ideas/05.md) | **#5** | **87/100** | **`UNSTRUCT-SHIELD`** | A+C+D+H | Conformal VRU uncertainty `DTCBF-QP` in `MetaDrive` + 4WD rover | **Closed-loop `DriveStudio`/`SplatAD` 3DGS wet-puddle Indian counterfactuals** + $`\alpha,\beta`$-**CROWN formal barrier certification** | ₹0 | **₹18,650** |
 
 ## Scoring Breakdown (`100`-Point Weighted Rubric)
 
@@ -31,4 +31,3 @@
 - **Instant desktop cyber-physical attack demo + hardware PUF novelty (`₹9.8k–₹12.8k`):** Pick [`ideas/03.md`](./ideas/03.md) (`CAN-PULSE-TWIN`).
 - **Indigenous Indian satellite (`NavIC L1+L5`) + Wi-Fi FTM anti-spoof research:** Pick [`ideas/04.md`](./ideas/04.md) (`NAVIC-GUARD`).
 - **Full 3DGS + formally verified (`alpha,beta-CROWN`) mobile robot safety:** Pick [`ideas/05.md`](./ideas/05.md) (`UNSTRUCT-SHIELD`).
-# research-capstone
